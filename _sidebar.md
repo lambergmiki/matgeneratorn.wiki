@@ -3,16 +3,15 @@
 WIP
 
 #### Dokumentation
-- [Slutrapport](Dokument-Slutrapport)
 - [Projektvision](Dokument-Projektvision)
-- [Ordlista](/Dokument/Ordlista)
+- [Slutrapport](Dokument-Slutrapport)
 
 
 ### Kravspecifikation & Backlog
-- [Kravspecifikation](Dokument-Kravspecifikation)
-- [Backlog](Dokument-Backlog)
+- [Kravspecifikation](Kravspecifikation)
+- [Backlog](Backlog)
 
 
 #### Testning
-- [Testspecifikation](Dokument-Testspecifikation)
-- [Testrapport](Dokument-Testrapport)
+- [Testspecifikation](Testspecifikation)
+- [Testrapport](Testrapport)
