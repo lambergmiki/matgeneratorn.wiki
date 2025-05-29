@@ -3,8 +3,8 @@
 WIP
 
 #### Dokumentation
-- [Projektvision](Dokument-Projektvision)
-- [Slutrapport](Dokument-Slutrapport)
+- [Projektvision](Projektvision)
+- [Slutrapport](Slutrapport)
 
 
 ### Kravspecifikation & Backlog
