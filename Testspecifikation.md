@@ -54,7 +54,7 @@ Samtliga manuella, och samtliga kommer i huvudsak att testa webbskrapningen och 
 * **Use case:** UC1
 * **Objective**: Att säkerställa att ett visst felmeddelande visas när recept inte hämtas pga avstängt API.
 * **Scenario:** API-fel/fel i webbapplikationens backend – användaren får feedback om att recepten inte kunde hämtas
-* **Precondition:** Nätverksuppkoppling, användaren ska befinna sig på startsidan av applikationen. Admin ska ha blivit ombedd att stänga av API:et i koden för testförsöket.
+* **Precondition:** Nätverksuppkoppling, användaren ska befinna sig på https://matgeneratorn.se/recipes. Admin ska ha blivit ombedd att stänga av API:et i koden för testförsöket.
 * **Test steps:**
   1. Navigera till webbapplikationen.
   2. Klicka på knappen **“Ge mig recepten!”**.
@@ -67,41 +67,38 @@ Samtliga manuella, och samtliga kommer i huvudsak att testa webbskrapningen och 
 * **Use case:** UC1
 * **Objective:** Att visa att recept hämtas och presenteras på ett förbestämt sätt vid musklick på "Ge mig recepten!"-knappen.
 * **Scenario:** API fungerar – användaren får sju receptkort
-* **Precondition:** Nätverksuppkoppling, användaren ska befinna sig på startsidan av applikationen.
+* **Precondition:** Nätverksuppkoppling, användaren ska befinna sig på https://matgeneratorn.se/recipes.
 * **Test steps:**
-  1. Navigera till webbapplikationen.
-  2. Klicka på knappen **“Ge mig recepten!”**.
-  3. Vänta tills recepten renderats.
+  1. Klicka på knappen **“Ge mig recepten!”**.
+  2. Vänta tills recepten renderats.
 * **Expected:**
   * Precis sju kort visas.
   * Varje kort innehåller:
     * Maträttens namn (text)
     * URL till receptets ursprungliga hemsida (klickbar länk)
-    * Se skärmdump nedan (urklipp från listan med sju recept)
-    * ![image.png](uploads/c798d46975cce769a165786e332ab44e/image.png)
+    * Bild på maträtten
+    * Samt dagstämpel (MÅN, TIS, etc.)
 
 ### TC1.3 Generera 5 vardagsrecept och 2 helgrecept
 
 * **Use case:** UC1
 * **Objective:** Att visa att det vid varje slumpad omgång hämtas 5 vardagsrecept och 2 helgrecept.
-* **Scenario:** API fungerar – användaren får sju receptkort
-* **Precondition:** Nätverksuppkoppling, Firefox som webbläsare, användaren ska befinna sig på startsidan av applikationen.
+* **Scenario:** API fungerar – användaren får sju receptkort.
+* **Precondition:** Nätverksuppkoppling, Firefox som webbläsare, användaren ska befinna sig på https://matgeneratorn.se/recipes.
 * **Test steps:**
-  1. Navigera till webbapplikationen.
-  2. Klicka på knappen **“Ge mig recepten!”**.
-  3. Vänta tills recepten renderats.
-  4. Tryck på "Se recept" på ett av recepten för att hamna på Arlas hemsida. Notera om receptet hör till en vardag/helgdag.
-  5. Högerklicka vart som helst på sidan och välj "Inspektera".
-  6. Ett nytt fönster, "Developer tools", öppnas. I sökfältet söker du på "helg" eller "vardag" beroende på vad du valde i steg 4.
-  7. ett \<script\>-stycke kommer att highlightas, säkerställ att "helg" eller "vardag" (se föregående steg) förekommer i det stycket som värde till nyckeln "recipeOccasion". Observera att vissa recept klassas som både "vardag" och "helg". Detta är förväntat beteende från Arla.se.
+  1. Klicka på knappen **“Ge mig recepten!”**.
+  2. Vänta tills recepten renderats.
+  3. Tryck på "Se recept" på ett av recepten för att hamna på Arlas hemsida. Notera om receptet hör till en vardag/helgdag.
+  4. Högerklicka vart som helst på sidan och välj "Inspektera".
+  5. Ett nytt fönster, "Developer tools", öppnas. I sökfältet söker du på "helg" eller "vardag" beroende på vad du valde i steg 4.
+  6. ett \<script\>-stycke kommer att highlightas, säkerställ att "helg" eller "vardag" (se föregående steg) förekommer i det stycket som värde till nyckeln "recipeOccasion". Observera att vissa recept klassas som både "vardag" och "helg". Detta är förväntat beteende från Arla.se.
 * **Expected:**
   * Precis sju kort visas.
   * Varje kort innehåller:
     * Maträttens namn (text)
     * URL till receptets ursprungliga hemsida (klickbar länk)
     * Se skärmdump med recept nedan.
-    * När man fullföljt steg 7 i "Test steps" ska man se en hel veckosedel med dagsvy (urklipp nedan)
-    * ![image.png](uploads/9e7ef349489e3da3d61ef3e13fda434e/image.png)
+    * När man fullföljt steg 6 i "Test steps" bör man se en hel veckosedel med tillhörande dagsvy.
 
 ### TC2.1 Generera en veckosedel enbart med valt filter
 
@@ -130,11 +127,8 @@ Samtliga manuella, och samtliga kommer i huvudsak att testa webbskrapningen och 
   5. Säkerställ att alla receptkort (7 st) renderats innan du tittar på Developer Tools igen.
   6. Observera sedan antalet ms/sekunder som anropen tog - det kan t.ex. se ut som i skärmdumpen i **Expected** nedan.
 * **Expected:**
+  * Ett slutresultat på mindre än 2000ms.
 
-  Ett resultat i antal millisekunder/sekunder. Här blev det 1.60s.
-* ![image.png](uploads/913aca86dcac1c0ce65f4d2da6b08471/image.png)
-
-### 
 
 ### TC6.1 Veckosedel genererar aldrig två likadana recept per slump
 
@@ -157,15 +151,11 @@ Samtliga manuella, och samtliga kommer i huvudsak att testa webbskrapningen och 
 
 * **Use case:** UC1
 * **Objective**: Att säkerställa att sju st recept (och dess metadata, titel + URL) hämtats på serversidan, och receptkort renderas på klientsidan.
-* **Scenario:** API fungerar, projektet pushas till GitLab och testsviten, inklusive denna, triggas och godkänns i pipelinen.
+* **Scenario:** API fungerar, scriptet för automatisk testning körs.
 * **Precondition:** Nätverksuppkoppling, admin kan göra en commit och pusha projektet till GitLab samt följa det via en webbläsare.
 * **Test steps:**
-  1. Gör en commit, oavsett vad.
-  2. Pusha mot GitLab.
-  3. Besök https://gitlab.lnu.se/1dv613/student/ml227cr/projects/matgeneratorn
-  4. Tryck på symbolen som ersätter den gröna bocken, här, och observera testet.
-  5. ![image.png](uploads/6527c8d0b0b83b17a662ee2fb9394745/image.png)
-* **Expected:**
-* Testet ska bli godkänt (kännetecknas av en grön bock) och hittas i testsviten, här:
+  1. Öppna ett terminalfönster i projektets root med kommandot `npm test`
+  2. Testet körs nu, invänta resultat.
 
-  ![image.png](uploads/f5112087516ebcec47b1a44df84c4d00/image.png)
+* **Expected:**
+* Testet ska bli godkänt (passed) samt visa statuskod 200 för just `POST`-testet i testsviten som kördes.
