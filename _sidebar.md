@@ -3,15 +3,12 @@
 WIP
 
 #### Dokumentation
-- [Projektvision](Dokument-Projektvision)
-- [Slutrapport](Dokument-Slutrapport)
-
-
-### Kravspecifikation & Backlog
+- [Projektvision](Projektvision)
+- [Slutrapport](Slutrapport)
+- [Grundläggande arkitektur](Arkitektur)
 - [Kravspecifikation](Kravspecifikation)
 - [Backlog](Backlog)
 
-
 #### Testning
 - [Testspecifikation](Testspecifikation)
-- [Testrapport](Testrapport)
+- [Komplett testrapport](Testrapport)
