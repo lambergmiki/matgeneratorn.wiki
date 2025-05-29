@@ -71,6 +71,6 @@ Inga ytterligare test skapade eller gjorda denna iteration pga lång sjukdom ino
 
 ### Kommentar
 
-Antal manuella tester: 3
+Antal manuella tester: 6
 
-Antal automatiska tester (ej inkluderade i tabellen): 3
+Antal automatiska tester (ej inkluderade i tabellen): 3, varav 2 inte är knutna till faktiska krav för applikationen.

@@ -7,11 +7,9 @@
 | Användarnamn | ml227cr                                  |
 | Studieform   | Distans                                  |
 | Projektnamn  | Matgeneratorn                            |
-| Tekniker     | JS, HTML/CSS, Nginx, Node.js, Express, PostgreSQL |
+| Tekniker     | JS, HTML/CSS, Nginx, Node.js, Express |
 
 ## Bakgrund och problembeskrivning
-
-> Beskriv **det problem systemet skall lösa**, alternativt det behov eller den möjlighet som finns med det nya systemet.
 
 Kreativiteten är inte alltid på topp när vi vecka in, vecka ut ska planera eller bestämma vad vi ska äta. Det leder ofta till...
 - stress inför beslut
@@ -26,8 +24,6 @@ Så, oavsett vilket problem du upplever i samband med att bestämma vad som ska 
 
 ## Användar/mål-grupper
 
-> Beskriv de **tilltänkta användarna**, ju mindre generell din beskrivning är desto enklare att bygga en bra applikation.
-
 Målgruppen är alla som lagar mat i sitt hushåll, som, med bakgrund i problembeskrivningen, behöver stöd i vardagen med vad som ska lagas och ätas.
 
 Målgruppen blir med andra ord väldigt stor och bred: män och kvinnor, ungdomar och vuxna. Därför är ambitionen att applikationen ska vara enkel och intuitiv - att använda den ska vara naturligt även för den som inte är datorvan, och applikationen ska kunna köras på i stort sett alla maskiner via en webbläsare.
@@ -35,8 +31,6 @@ Målgruppen blir med andra ord väldigt stor och bred: män och kvinnor, ungdoma
 De som inte äter hemma regelbundet samt de som inte surfar eller använder en dator/smartphone till vardags faller naturligtvis bort från ovan nämnda målgrupp.
 
 ## Marknad
-
-> **Beskriv konkurrerande och liknande system**. Vad gör dessa unika, vilka svagheter respektive styrkor har de, vilken målgrupp vänder de sig till? Försök att tänka brett och generellt (det kanske inte finns något annat system som är exakt samma som det du tänker göra); t.ex. hur löser användarna det problem du tänkt lösa i dagsläget?
 
 https://vadfanskajaglagatillmiddag.nu/
 Denna app slumpar fram ett recept (URL) baserat på om du önskar "vanlig" (ingen preferens) mat eller vegetariskt. 
@@ -57,8 +51,6 @@ Stora, välkända aktörer som erbjuder ett liknande koncept, men mer "komplett"
 
 ## Baskrav/Egenskaper/Features/Unique Selling Points
 
-> Ett baskrav är ett krav på en hög nivå och innehåller inga detaljer, detaljerna kommer snarare i kravspecifikationen.
-
 - Kan generera ett antal recept, ett till sju (veckosedel)
 - Kan generera recept baserat på kategori (kött/veg)
 - Kan generera recept baserat på kategori (vardagsrätt/helgrätt)
@@ -70,11 +62,10 @@ Framtida/önskade features
 
 ## Teknik
 
-> I detta projekt för vi även in ett avsnitt kring tekniker du tänkt använda dig av, då detta är en viktig punkt i dessa projekt. Tekniker kan väljas utifrån tidigare erfarenhet, att man vill testa eller lära sig något, industristandard, tillgänglighet, etc. Teknik kan vara alltifrån val av programmeringsspråk, speciella API:er, ramverk, hårdvaruplattformar, servermjukvaror etc.
-
 - JavaScript
 - HTML/CSS
 - Node.js
 - Express
-- PostgreSQL
+- PostgreSQL <- kom aldrig till anvädning under kursens 10 veckor...
+- ... istället tillkom TailwindCSS som ny teknik.
 - Nginx

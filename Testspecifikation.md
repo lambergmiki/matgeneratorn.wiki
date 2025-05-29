@@ -6,20 +6,19 @@ Målet med detta dokument är att skapa överblick över testningen i projektet 
 
 Jag kommer att använda mig av manuella tester till en början då jag vill få en "känsla" för vilken data och funktionalitet jag är ute efter. Kravspecifikationen må vara hyfsat detaljerad, men som utvecklare vill jag testa på vägen på ett agilt sätt med enhetstester. När jag är nöjd med funktionaliteten kommer jag att introducera komponenttester (även dessa manuella) innan jag släpper applikationen till kunden för betatestande.
 
-Jag kommer alltså använda mig av
+Jag kommer alltså använda mig av:
 
 * Enhetstester
 * Komponenttester
 * Betatester
 
-Samtliga manuella, och samtliga kommer i huvudsak att testa webbskrapningen och dess datainsamling.
+Nästan samtliga manuella, och samtliga kommer i huvudsak att testa hämtandet av data (via API) och renderingen av denna data på klientsidan.
 
 Övrigt:
 
 * Varje krav kommer att ha ett test
 * Det kommer finnas minst ett use case (användarfall) och detta/dessa kommer ha ett eget manuellt testfall
-* Jag kommer troligtvis inte introducera automatiska tester i denna kurs, men istället ha en testsvit i Postman som är väldigt lämpligt för mitt testande
-* ... Om automatiska tester mot förmodan blir aktuellt så tänker jag på Jest
+* Jag kommer ha ett begränsat antal automatiska tester i denna kurs, och istället ha en testsvit i Postman som är väldigt lämpligt för mitt testande.
 
 ## Tidsplan
 
@@ -62,6 +61,7 @@ Samtliga manuella, och samtliga kommer i huvudsak att testa webbskrapningen och 
 * **Expected:**
   * Ett simpelt felmeddelande i JSON-format visas för slutanvändaren: _"API seems to be disabled, contact application manager."_
 
+
 ### TC1.2 Generera veckosedel
 
 * **Use case:** UC1
@@ -78,6 +78,7 @@ Samtliga manuella, och samtliga kommer i huvudsak att testa webbskrapningen och 
     * URL till receptets ursprungliga hemsida (klickbar länk)
     * Bild på maträtten
     * Samt dagstämpel (MÅN, TIS, etc.)
+
 
 ### TC1.3 Generera 5 vardagsrecept och 2 helgrecept
 
@@ -100,6 +101,7 @@ Samtliga manuella, och samtliga kommer i huvudsak att testa webbskrapningen och 
     * Se skärmdump med recept nedan.
     * När man fullföljt steg 6 i "Test steps" bör man se en hel veckosedel med tillhörande dagsvy.
 
+
 ### TC2.1 Generera en veckosedel enbart med valt filter
 
 * **Use case:** UC2
@@ -112,6 +114,7 @@ Samtliga manuella, och samtliga kommer i huvudsak att testa webbskrapningen och 
   3. Observera receptkorten som visas.
 * **Expected:**
   * Sju st receptkort visas som vars huvudingrediens motsvarar vald kategori, alternativt endast vegetariskt recept om man valt "vego".
+
 
 ### TC4.1 Generera veckosedel på kravställd maxtid
 
@@ -142,8 +145,7 @@ Samtliga manuella, och samtliga kommer i huvudsak att testa webbskrapningen och 
   3. Observera receptkorten som visas och att inget recept upprepas i veckosedeln.
 
   **Expected:**
-
-  Sju st receptkort där samtliga är unika.
+  * Sju st receptkort där samtliga är unika.
 
 ## Automatisk testning & dokumentation
 
@@ -158,4 +160,4 @@ Samtliga manuella, och samtliga kommer i huvudsak att testa webbskrapningen och 
   2. Testet körs nu, invänta resultat.
 
 * **Expected:**
-* Testet ska bli godkänt (passed) samt visa statuskod 200 för just `POST`-testet i testsviten som kördes.
+  * Testet ska bli godkänt (passed) samt visa statuskod 200 för just `POST`-testet i testsviten som kördes.

@@ -2,7 +2,7 @@
 
 Grundläggande funktionalitet (hänvisning till MG-01, MG-02, MG-04 & MG-06) är till stor del implementerad. I korta drag är det möjligt att:
 * Slumpa fram sju st recept i form av en veckosedel (krav MG-01)...
-    * ... där alla är unika (MG-06)
+    - ... där alla är unika (MG-06)
 * Slumpa fram sju st unika recept baserat på en kategori (delkrav i MG-02)
 * Få en veckosedel presenterad inom en rimlig tidsram (MG-04)
 * Navigera på och använda applikationen på ett enkelt sätt (delkrav i MG-05)
@@ -33,11 +33,8 @@ Det kommer in en ström av feedback men min bedömning är att redan uppsatta is
 
 # Teststatus
 
-[Testspecifikation](https://github.com/lambergmiki/matgeneratorn/wiki/Testspecifikation)
-[Testrapport](https://github.com/lambergmiki/matgeneratorn/wiki/Testrapport)
+Samtliga tester som är specificerade i [testspecifikationen](https://github.com/lambergmiki/matgeneratorn/wiki/Testspecifikation) är genomförda och godkända, "passed".
 
+Resultaten för samtliga test kan hittas i [testrapporten](https://github.com/lambergmiki/matgeneratorn/wiki/Testrapport).
 
-Alla tester för implementationer av krav KR1, KR2, KR3 och KR5 är godkända. Se Kravspecifikation/Product backlog och Testspecifikation.
-
-De buggar som hittats vid testning under kursens gång finns beskrivna i Buggrapport.
-Buggar som upptäcks framöver kommer läggas upp som issues på projektets GitHub-sida och hanteras därifrån.
+Buggar och övriga förfrågningar mottages mer än gärna, mina kontaktuppgifter finns i projektetets README - precis som roadmapen med kommande utveckling.
