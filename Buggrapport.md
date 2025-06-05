@@ -1,0 +1,1 @@
+Här kommer jag att dokumentera existerande buggar och bedöma om dessa ska prioriteras in i roadmapen i projektets README.

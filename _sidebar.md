@@ -1,7 +1,5 @@
 ### [Startsida](home)
 
-WIP
-
 #### Dokumentation
 - [Projektvision](Projektvision)
 - [Slutrapport](Slutrapport)
@@ -12,3 +10,6 @@ WIP
 #### Testning
 - [Testspecifikation](Testspecifikation)
 - [Komplett testrapport](Testrapport)
+
+### Övrigt
+- [Buggrapport](Buggrapport)
